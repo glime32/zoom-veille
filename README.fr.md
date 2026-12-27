@@ -24,6 +24,8 @@ Pas d'accès X11 sous Wayland, donc il passe par le runner « fenêtres » de KW
 
 ## Installation
 
+**Télécharger :** [dernière version](https://github.com/glime32/zoom-veille/releases/latest), déjà compilé pour Linux x86-64.
+
 ```bash
 ./install.sh
 ```

@@ -24,6 +24,8 @@ No X11 on Wayland, so it lists windows through KWin's KRunner "windows" runner o
 
 ## Install
 
+**Download:** [latest release](https://github.com/glime32/zoom-veille/releases/latest), built for Linux x86-64.
+
 ```bash
 git clone https://github.com/glime32/zoom-veille && cd zoom-veille && ./install.sh
 ```
